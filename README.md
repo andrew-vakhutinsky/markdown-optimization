@@ -8,7 +8,9 @@ This independent, synthetic example uses Nixtla’s [StatsForecast](https://gith
 
 ## Does the extra uncertainty model pay for itself?
 
-Across ten simulated histories, modeling demand noise improved revenue after shipping by **0.222%** on average relative to point estimates. Adding price-response uncertainty improved it by **0.210%** relative to the same baseline. The latter beat point estimates in eight runs but beat demand noise alone in only three. These are paired simulation results, not estimates of a real retailer’s revenue lift. The small difference warrants more replications and sensitivity analysis before selecting a policy.
+Across 10 synthetic simulations, optimizing prices from point estimates increased revenue after freight by **6.60%** on average over a fixed 20% markdown. Modeling demand noise added **0.22%** over point estimates. These percentages use different denominators. Each comparison averages the ten within-run percentage changes.
+
+Adding price-response uncertainty to demand noise raised revenue in **3 of 10 runs**. Only **96 of 4,480** market prices changed. Of those, **75** were higher (smaller markdowns) and **21** lower. That direction is consistent with the single-market analysis in my [working paper](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3875689). The four-price grid may limit how often decisions change. A finer-grid experiment would test that hypothesis. The simulation does not establish a revenue lift for a real retailer.
 
 ![Paired percentage changes for ten simulations](results/comparison.png)
 
